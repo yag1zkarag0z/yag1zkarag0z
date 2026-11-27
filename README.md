@@ -1,7 +1,7 @@
 # Yağız Karagöz
 
-📍 **Learning AI/ML**
+📍 **Applied AI/ML with Python**
 
-I’m in the early stages of my AI/ML studies. Right now I’m learning how to explore, clean, and prepare data with Python.
+I use NumPy and pandas to explore datasets, check data quality, and prepare data for analysis. My current work includes handling missing values, checking for duplicates, and making data types consistent.
 
-Next, I’ll train a simple model and learn how to evaluate it on data it hasn’t seen.
+My next focus is building baseline models with scikit-learn and evaluating how well they perform on data they haven’t seen during training.
